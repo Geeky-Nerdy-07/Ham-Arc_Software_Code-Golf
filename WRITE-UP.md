@@ -1,3 +1,5 @@
+**NOTE:** I tried to solve the problem in both the languages I knew i.e. Java and Python. This helped me learning even more!
+
 **ACKNOWLEDGEMENTS**
 
 I would like to express my heartfelt gratitude to the whole of HAM-ARC team who introduced me to this crazy, interesting and amazing thing like code golf! Such
@@ -34,5 +36,5 @@ the memory as well as the lines of code(bytes).
 Firstly, I got to know about code golf itself! Then by solving one of the problem, I learnt so many new built-in functions of Python and Java like .bin() that converts
 a number to its binary equivalent directly. I also revised Math pertaining to Prime numbers and coding optimizations while calculating number of factors.
 This task also taught me different ways of thinking the approaches of the problem. How can we optimize our code by using various shorthand methods and many more.
-I tried to produce the best results on my own, although it might not be the best possible solution but according to me, it has taught me a lot so I consider it better
-than many others.
+I tried to produce the best results on my own, although it might not be the best possible solution but according to me, it has taught me a lot so I consider it better than many others. I tried to implement the above stated logic in both the languages I knew and got to know that a shorter and enhanced version of the codes 
+can be written with betterment in Python rather than Java.
